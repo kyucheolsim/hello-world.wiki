@@ -1,4 +1,4 @@
 # Heading 1
-[readme](file:///hello-world/README.md)
+[readme](file:///README.md)
 [readme](https://github.com/kyucheolsim/hello-world/blob/master/README.md)
 ![image](https://github.com/unicorn.png)

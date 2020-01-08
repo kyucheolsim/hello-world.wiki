@@ -1,1 +1,1 @@
-# New Page
+# Heading 1

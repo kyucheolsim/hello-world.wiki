@@ -1,2 +1,2 @@
 # Heading 1
-![image](file:///image.jpg)
+![image](https://github.com/unicorn.png)
